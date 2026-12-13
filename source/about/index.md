@@ -83,7 +83,7 @@ type: "about"
 
 - ✉️ 邮箱：`2761748384@qq.com`
 - 🐙 GitHub：[github.com/Galaxy10243](https://github.com/Galaxy10243)
-- 📘 博客 / 主页：[galaxyfly.xyz](galaxyfly.xyz)
+- 📘 博客 / 主页：[Galaxy10243.github.io](https://galaxy10243.github.io/)
 
 ---
 

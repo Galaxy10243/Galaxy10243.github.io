@@ -25,3 +25,7 @@ Hexo generates the category and tag archives from this metadata. Keep one catego
 ## Writing and previewing
 
 Create a post with `npx hexo new post "Article title"`, edit the generated Markdown file under `source/_posts/`, then preview with `npm run server` at `http://localhost:4000`.
+
+## Publishing
+
+Push changes to the `hexo-source` branch to trigger the GitHub Pages workflow. The published site is `https://galaxy10243.github.io/`.
